@@ -1,0 +1,14 @@
+C:\Users\LORD-laptop\source\repos\Project 1 DR Samir\Project 1 DR Samir\bin\Debug\net10.0\Project 1 DR Samir.exe
+C:\Users\LORD-laptop\source\repos\Project 1 DR Samir\Project 1 DR Samir\bin\Debug\net10.0\Project 1 DR Samir.deps.json
+C:\Users\LORD-laptop\source\repos\Project 1 DR Samir\Project 1 DR Samir\bin\Debug\net10.0\Project 1 DR Samir.runtimeconfig.json
+C:\Users\LORD-laptop\source\repos\Project 1 DR Samir\Project 1 DR Samir\bin\Debug\net10.0\Project 1 DR Samir.dll
+C:\Users\LORD-laptop\source\repos\Project 1 DR Samir\Project 1 DR Samir\bin\Debug\net10.0\Project 1 DR Samir.pdb
+C:\Users\LORD-laptop\source\repos\Project 1 DR Samir\Project 1 DR Samir\obj\Debug\net10.0\Project 1 DR Samir.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LORD-laptop\source\repos\Project 1 DR Samir\Project 1 DR Samir\obj\Debug\net10.0\Project 1 DR Samir.AssemblyInfoInputs.cache
+C:\Users\LORD-laptop\source\repos\Project 1 DR Samir\Project 1 DR Samir\obj\Debug\net10.0\Project 1 DR Samir.AssemblyInfo.cs
+C:\Users\LORD-laptop\source\repos\Project 1 DR Samir\Project 1 DR Samir\obj\Debug\net10.0\Project 1 DR Samir.csproj.CoreCompileInputs.cache
+C:\Users\LORD-laptop\source\repos\Project 1 DR Samir\Project 1 DR Samir\obj\Debug\net10.0\Project 1 DR Samir.dll
+C:\Users\LORD-laptop\source\repos\Project 1 DR Samir\Project 1 DR Samir\obj\Debug\net10.0\refint\Project 1 DR Samir.dll
+C:\Users\LORD-laptop\source\repos\Project 1 DR Samir\Project 1 DR Samir\obj\Debug\net10.0\Project 1 DR Samir.pdb
+C:\Users\LORD-laptop\source\repos\Project 1 DR Samir\Project 1 DR Samir\obj\Debug\net10.0\Project 1 DR Samir.genruntimeconfig.cache
+C:\Users\LORD-laptop\source\repos\Project 1 DR Samir\Project 1 DR Samir\obj\Debug\net10.0\ref\Project 1 DR Samir.dll
